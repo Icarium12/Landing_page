@@ -1,0 +1,1 @@
+Designing a landing page to best fit a layout picture given.
