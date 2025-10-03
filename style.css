@@ -91,3 +91,25 @@ li {
     width: 800px;
     justify-content: flex-end;
 }
+
+.action {
+    display: flex;
+    justify-content: center;
+    flex: 1;
+}
+
+.action-container {
+    border: 5px solid purple;
+    display: flex;
+    justify-content: space-between;
+    width: 900px;
+}
+
+.action-text, .action-button {
+    padding: 20px;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+}
