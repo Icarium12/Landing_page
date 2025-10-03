@@ -32,6 +32,7 @@ a {
 .logo-text {
     font-size: 24px;
     color: #F9FAF8;
+    font-weight: 900;
 }
 
 li {
@@ -40,8 +41,9 @@ li {
 
 .logo {
     display: flex;
-    justify-content: space-between;
+    justify-content: space-evenly;
     align-items: center;
+    margin-bottom: 20px;
 }
 
 .links {
@@ -51,7 +53,7 @@ li {
 .header-lower {
     display: flex;
     justify-content: center;
-    flex: 1;
+    margin-bottom: 100px;
 }
 
 .image-placeholder, .text-section {
@@ -60,9 +62,11 @@ li {
 }
 
 .image-placeholder {
-    background-color: gray;
+    background-color: rgb(121, 115, 115);
     text-align: center;
     color: #E5E7EB;
+    text-align: center;
+    margin-top: 70px;
 }
 
 button {
@@ -74,6 +78,12 @@ button {
     color: #E5E7EB;
     font-size: 20px;
     font-weight: bold;
+}
+
+.mid-section {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 100px;
 }
 
 .random-info {
@@ -105,6 +115,7 @@ button {
     justify-content: center;
     width: 200px;
     margin: 10px;
+    text-align: center;
 }
 
 .quote-box{
@@ -113,6 +124,7 @@ button {
     align-items: center;
     background-color: #E5E7EB;
     row-gap: 0px;
+    padding: 90px;
 }
 
 .quote {
@@ -132,28 +144,46 @@ button {
     font-weight: bold;
     margin-top: -50px;
     margin-bottom: 50px;
+    font-size: 25px;
 }
 
 .action {
     display: flex;
     justify-content: center;
     flex: 1;
-    height: 1000px;
+    padding: 90px;
 }
 
 .action-container {
     display: flex;
-    justify-content: space-between;
-    width: 900px;
+    justify-content: space-evenly;
+    width: 1000px;
+    height: 150px;
     background-color: #3882F6;
+    border-radius: 10px;
+    align-items: center;
 }
 
-.action-text, .action-button {
+.action-text {
     padding: 20px;
+    color: #F9FAF8;
+}
+strong {
+    font-size: 26px;
+}
+
+.action-button {
+    border: 2px solid white;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    width: 130px;
 }
 
 footer {
     display: flex;
     justify-content: center;
     background-color: #1F2937;
+    color: #F9FAF8;
+    padding: 50px;
 }
