@@ -17,6 +17,7 @@ li {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    border: 5px solid yellow;
 }
 
 .links {
@@ -67,4 +68,26 @@ li {
     justify-content: center;
     width: 200px;
     margin: 10px;
+}
+
+.quote-box{
+    border: 5px solid blue;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.quote {
+    border: 5px solid green;
+    display: flex;
+    width: 800px;
+    justify-content: center;
+    
+}
+
+.author {
+    border: 5px solid beige;
+    display: flex;
+    width: 800px;
+    justify-content: flex-end;
 }
